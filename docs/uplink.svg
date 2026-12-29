@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276">
+  <title>UPLINK</title>
+  <path fill="#ffbd52" d="M0 40h196v236H0z"/>
+  <path fill="#edf1ef" d="M201 20h196v256H201zM1004 31h196v245h-196z"/>
+  <path fill="#e97445" d="M402 69h195v207H402z"/>
+  <path fill="#9cc2cf" d="M602 0h196v276H602z"/>
+  <path fill="#86cdbf" d="M803 54h196v222H803z"/>
+  <g fill="#121f24" fill-rule="evenodd">
+    <path d="M36 83h34v88q0 32 28 32t28-32V83h34v91q0 60-62 60t-62-60Z"/>
+    <path d="M247 75h61q53 0 53 50t-53 51h-27v45h-34Zm34 30v41h23q22 0 22-21t-22-20Z"/>
+    <path d="M453 100h34v115h69v30H453Z"/>
+    <path d="M682 65h36v146h-36Z"/>
+    <path d="M837 92h34l61 90V92h33v146h-33l-62-91v91h-33Z"/>
+    <path d="M1046 81h34v62l52-62h43l-58 65 61 81h-43l-41-56-14 16v40h-34Z"/>
+  </g>
+</svg>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121f24">
+  <title>IronSight · 峡谷中继站</title>
+  <meta name="description" content="在这款单人第一人称射击游戏里，即使一枪打偏，你也有机会把哨兵从中继站的入口引开。用虚幻引擎 5.9 制作。">
+  <link rel="canonical" href="https://pengzzzzz.github.io/IronSight/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://pengzzzzz.github.io/IronSight/">
+  <link rel="alternate" hreflang="en" href="https://pengzzzzz.github.io/IronSight/en/">
+  <meta property="og:title" content="IronSight · 峡谷中继站">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pengzzzzz.github.io/IronSight/">
+  <meta property="og:description" content="在这款单人第一人称射击游戏里，即使一枪打偏，你也有机会把哨兵从中继站的入口引开。">
+  <meta property="og:image" content="https://pengzzzzz.github.io/IronSight/media/yard.jpg">
+  <meta property="og:image:alt" content="夕阳下，天线、外院和两条坡道围着中央平台。">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="reticle.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#watch">跳到播放器</a>
+<header class="bar">
+  <nav aria-label="页面导航">
+    <a href="#watch">看实机</a>
+    <a href="#mission">任务</a>
+    <a href="#weather">天气</a>
+  </nav>
+  <a class="mark" href="#top" aria-label="IronSight · UPLINK"><img src="reticle.svg" width="32" height="32" alt="">UPLINK</a>
+  <div class="links">
+    <a href="en/" hreflang="en" lang="en" data-lang>English</a>
+    <a href="https://github.com/PeNgzzzzz/IronSight">GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="name">
+    <h1 id="name">IronSight</h1>
+    <p>在这款单人第一人称射击游戏里，即使一枪打偏，你也有机会把哨兵从中继站的入口引开。</p>
+    <div class="deck">
+      <nav class="tabs" aria-label="实机片段">
+        <a data-time="0" class="tab t0" href="media/uplink.mp4#t=0" aria-label="播放 听见枪响 00:00">循声</a>
+        <a data-time="26" class="tab t1" href="media/uplink.mp4#t=26" aria-label="播放 侧翼夹击 00:26">夹击</a>
+        <a data-time="34" class="tab t2" href="media/uplink.mp4#t=34" aria-label="播放 击碎掩体 00:34">破拆</a>
+        <a data-time="41" class="tab t3" href="media/uplink.mp4#t=41" aria-label="播放 油桶连爆 00:41">连爆</a>
+        <a data-time="50" class="tab t4" href="media/uplink.mp4#t=50" aria-label="播放 暴雨来临 00:50">雷雨</a>
+      </nav>
+      <div class="landscape">
+        <img class="panorama" width="1920" height="1080" fetchpriority="high" src="media/dusk.jpg" alt="落日照亮峡谷中继站的天线、平台和圆形训练靶。">
+        <img class="peek" alt="" hidden>
+        <a class="action play" data-time="0" href="media/uplink.mp4#t=0"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>播放 60 秒实机</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="theater" id="watch" aria-labelledby="theater-title">
+    <div class="heading enter">
+      <h2 id="theater-title">实机回放</h2>
+      <p id="warning">原声含枪响和爆炸，片末有短暂的闪电。</p>
+    </div>
+    <div class="console">
+      <nav class="chapters" aria-label="选择片段">
+        <a href="media/uplink.mp4#t=0" data-time="0" data-chapter="sound" data-preview="media/sight.jpg" data-text="一枪落空。哨兵转向声源，同伴留在原位。" aria-current="true" class="enter">
+          <time datetime="PT0S">00:00</time> 听见枪响
+        </a>
+        <a href="media/uplink.mp4#t=26" data-time="26" data-chapter="squad" data-preview="media/flank.jpg" data-text="电网恢复后，步枪手压住通道，突击兵从侧面靠近。" class="enter">
+          <time datetime="PT26S">00:26</time> 侧翼夹击
+        </a>
+        <a href="media/uplink.mp4#t=34" data-time="34" data-chapter="cover" data-preview="media/glass.jpg" data-text="隔着玻璃射击。裂纹展开，后面的木箱也碎了。" class="enter">
+          <time datetime="PT34S">00:34</time> 击碎掩体
+        </a>
+        <a href="media/uplink.mp4#t=41" data-time="41" data-chapter="fuel" data-preview="media/fire.jpg" data-text="第一只油桶起火，火势沿着地面蔓延。" class="enter">
+          <time datetime="PT41S">00:41</time> 油桶连爆
+        </a>
+        <a href="media/uplink.mp4#t=50" data-time="50" data-chapter="storm" data-preview="media/strike.jpg" data-text="留意天线左侧。看见闪光之后，雷声才传过来。" class="enter">
+          <time datetime="PT50S">00:50</time> 暴雨来临
+        </a>
+      </nav>
+      <div class="screen enter">
+        <div class="film">
+          <video controls playsinline preload="none" poster="media/sight.jpg" width="1600" height="900" aria-label="播放 60 秒实机" aria-describedby="warning">
+            <source src="media/uplink-small.mp4" media="(max-width: 760px)" type="video/mp4">
+            <source src="media/uplink.mp4" type="video/mp4">
+            <track kind="captions" label="简体中文" srclang="zh-Hans" src="media/zh.vtt" default>
+            <track kind="captions" label="English" srclang="en" src="media/en.vtt">
+            <a href="media/uplink.mp4">打开视频</a>
+          </video>
+          <img class="peek" alt="" hidden>
+        </div>
+        <div class="film-detail">
+          <p id="summary">一枪落空。哨兵转向声源，同伴留在原位。</p>
+          <div><a href="media/uplink.mp4">打开视频 ↗</a><a href="media/uplink-small.mp4">小屏版 ↗</a></div>
+        </div>
+        <p role="alert" hidden>暂时无法播放，请打开独立视频文件。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission" id="mission" aria-labelledby="field-title">
+    <div class="heading enter">
+      <h2 id="field-title">夺回中继站</h2>
+      <p>清空外院，到 GRID 合闸。增援从另一侧进入，击退他们，再去天线下激活 UPLINK。</p>
+    </div>
+    <div class="stills">
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=4" data-time="4" aria-label="播放片段 · 高台下的院区 00:04">
+          <img src="media/yard.jpg" loading="lazy" alt="夕阳下，天线、外院和两条坡道围着中央平台。" width="1280" height="720">
+          <time datetime="PT4S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:04</time>
+        </a>
+        <figcaption><strong>高台下的院区</strong> 从平台下坡，前方就是 UPLINK。</figcaption>
+      </figure>
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=22" data-time="22" aria-label="播放片段 · 一阵脚步 00:22">
+          <img src="media/sprint.jpg" loading="lazy" alt="守卫向拿着霰弹枪的玩家转身。" width="1280" height="720">
+          <time datetime="PT22S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:22</time>
+        </a>
+        <figcaption><strong>一阵脚步</strong> 蹲走了 2.45 米，刚冲刺，哨兵就转了身。</figcaption>
+      </figure>
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=13" data-time="13" aria-label="播放片段 · 引开哨兵 00:13">
+          <img src="media/search.jpg" loading="lazy" alt="哨兵举枪检查坡道附近的通道。" width="1280" height="720">
+          <time datetime="PT13S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:13</time>
+        </a>
+        <figcaption><strong>引开哨兵</strong> 手雷在坡道旁炸响。他检查了两侧，没开一枪。</figcaption>
+      </figure>
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=34" data-time="34" aria-label="播放片段 · 玻璃之后 00:34">
+          <img src="media/glass.jpg" loading="lazy" alt="标有易碎警告的玻璃上出现放射状裂纹。" width="1280" height="720">
+          <time datetime="PT34S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:34</time>
+        </a>
+        <figcaption><strong>玻璃之后</strong> 第一枪留下裂纹，下一枪打通射线。</figcaption>
+      </figure>
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=41" data-time="41" aria-label="播放片段 · 当心地面 00:41">
+          <img src="media/fire.jpg" loading="lazy" alt="油桶之间的地面窜起火焰。" width="1280" height="720">
+          <time datetime="PT41S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:41</time>
+        </a>
+        <figcaption><strong>当心地面</strong> 两只油桶之间，地面也烧了起来。</figcaption>
+      </figure>
+      <figure class="still enter">
+        <a href="media/uplink.mp4#t=26" data-time="26" aria-label="播放片段 · 增援到了 00:26">
+          <img src="media/flank.jpg" loading="lazy" alt="玩家正瞄向通道，另一名敌人从瞄具左侧接近。" width="1280" height="720">
+          <time datetime="PT26S"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>00:26</time>
+        </a>
+        <figcaption><strong>增援到了</strong> 盯着远处的枪口，左边的突击兵就贴了上来。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="weather" id="weather" aria-labelledby="weather-title">
+    <div class="forecast enter">
+      <h2 id="weather-title">一座站，五种天色</h2>
+      <p>同一台相机对准峡谷。太阳落下，暴雨越过天线，夜里能看见照亮坡道的灯。</p>
+      <a class="action" href="media/uplink.mp4#t=50" data-time="50"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M4 2v16l14-8z"/></svg>听一声近雷</a>
+    </div>
+    <figure class="sky enter">
+      <div class="sky-view">
+        <img width="1600" height="900" src="media/dusk.jpg" loading="lazy" alt="中继站迎着斜阳" class="current">
+        <img width="1600" height="900" src="media/rain.jpg" loading="lazy" alt="雨幕遮住了峡谷" aria-hidden="true">
+        <img width="1600" height="900" src="media/night.jpg" loading="lazy" alt="院区亮起夜灯" aria-hidden="true">
+        <img width="1600" height="900" src="media/noon.jpg" loading="lazy" alt="日光照亮红色岩壁" aria-hidden="true">
+        <img width="1600" height="900" src="media/mist.jpg" loading="lazy" alt="雾气从远处涌来" aria-hidden="true">
+      </div>
+      <figcaption><span>中继站迎着斜阳</span><button type="button" data-pause="暂停轮播" data-resume="继续轮播" hidden>暂停轮播</button></figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer>
+  <img class="sign" src="uplink.svg" width="1200" height="276" alt="UPLINK" loading="lazy">
+  <div class="end">
+    <div><strong>IronSight · 单人第一人称射击原型</strong><p>使用脚本输入和观察机位录制。这里只展示游戏影像，试玩包暂未公开。</p></div>
+    <nav aria-label="制作与实测">
+      <a href="https://github.com/PeNgzzzzz/IronSight/blob/main/NOTES.md">制作手记 ↗</a>
+      <a href="https://github.com/PeNgzzzzz/IronSight/blob/main/CREDITS.md">素材与署名 ↗</a>
+      <a href="en/" data-lang>English</a>
+      <a href="#top">回到顶部 ↑</a>
+    </nav>
+  </div>
+  <p class="by">© 2026 <a href="https://github.com/PeNgzzzzz/IronSight">PeNgzzzzz</a> · Unreal Engine 5.9</p>
+</footer>
+</body>
+</html>
